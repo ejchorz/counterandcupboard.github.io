@@ -7,7 +7,7 @@
 <meta name="description" content="Practical, honest buying guides for home cooks and organizers: cookware, knives, coffee, storage, and the cupboard systems that earn their space.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Zilla+Slab:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
@@ -31,208 +31,341 @@
 <meta name="twitter:image" content="https://counterandcupboard.com/og-default.png">
 
 <style>
-:root{
-  --porcelain:#F6F5F0; --card:#FFFFFF; --ink:#26271F; --olive:#41502F;
-  --olive-soft:#5C6B45; --brass:#BE8A2F; --steel:#8B8F86; --rule:#DDDACF;
+/* Hallmark v2.0.0 · theme: editorial (dealt 1/3, seed trustworthy-plain-spoken-index-kitchen-f360·5c635531·2026-12-05·r0) · genre: editorial · copy: verbatim · idea: a magazine contents page for kitchen buying guides · posture: light/display-condensed/chromatic-green · hero: the existing sentence under a masthead rule, a guide link inside the first screen · redesign: homepage only
+   critique: identical icon cards, brass kickers, and a cream serif hero read as a template; contents rows and a condensed head replace that structure
+   waive: "Skip to guides" is an accessibility control, not a rewrite of the published sentences. The arrow glyph is dropped from "Read the guide"; the words stay. */
+:root {
+  --color-paper: oklch(96% 0.004 100);
+  --color-paper-2: oklch(93% 0.006 100);
+  --color-paper-3: oklch(89.5% 0.008 100);
+  --color-ink: oklch(16% 0.012 280);
+  --color-ink-2: oklch(29% 0.011 280);
+  --color-muted: oklch(40% 0.012 80);
+  --color-rule: oklch(84% 0.008 100);
+  --color-rule-2: oklch(46% 0.014 100);
+  --color-accent: oklch(42% 0.12 152);
+  --color-accent-ink: oklch(98% 0.005 88);
+  --color-focus: oklch(42% 0.13 152);
+  --font-display: "Bricolage Grotesque", ui-sans-serif, sans-serif;
+  --font-body: "Source Serif 4", ui-serif, Georgia, serif;
+  --radius-card: 0;
+  --rule-hair: 1px;
+  --rule-heavy: 4px;
+  --tracking-display: -0.012em;
+  --display-weight: 800;
+  --wrap: 1120px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-short: 160ms;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{background:var(--porcelain);color:var(--ink);font:400 17px/1.7 'Karla',system-ui,sans-serif}
-a{color:var(--olive)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
-h1,h2,h3,.wordmark{font-family:'Zilla Slab',serif;color:var(--ink)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-.narrow{max-width:740px;margin:0 auto;padding:0 22px}
-
-/* header */
-header.site{border-bottom:1px solid var(--rule);background:var(--porcelain)}
-.bar{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:16px;flex-wrap:wrap}
-.wordmark{font-size:26px;font-weight:600;letter-spacing:.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
-.wordmark svg{flex:none}
-nav.main a{font-size:15px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--olive);margin-left:22px;font-weight:700}
-nav.main a:hover{color:var(--brass)}
-
-/* hero */
-.hero{padding:64px 0 30px;text-align:left}
-.hero h1{font-size:clamp(34px,5.5vw,54px);line-height:1.12;font-weight:600;max-width:16ch}
-.hero p.lede{margin-top:18px;max-width:52ch;font-size:19px;color:#3c3d34}
-.toolstrip{margin:44px 0 8px}
-.toolstrip svg{width:100%;height:auto;display:block}
-
-/* cards */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;padding:34px 0 64px}
-.card{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--rule);border-radius:6px;padding:26px 24px 22px;display:flex;flex-direction:column;gap:10px;transition:border-color .18s,transform .18s}
-.card:hover{border-top-color:var(--brass);transform:translateY(-2px)}
-.eyebrow{font:700 12px/1 'Karla';letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
-.card h3{font-size:22px;line-height:1.25;font-weight:600}
-.card h3 a{text-decoration:none;color:var(--ink)}
-.card h3 a:hover{color:var(--olive)}
-.card p{font-size:15.5px;color:#4a4b41}
-.card .more{margin-top:auto;font:700 14px 'Karla';letter-spacing:.05em;color:var(--olive);text-decoration:none}
-.card .more:hover{color:var(--brass)}
-
-/* article */
-article.post{padding:56px 0 30px}
-article.post .eyebrow{margin-bottom:14px;display:block}
-article.post h1{font-size:clamp(30px,4.6vw,44px);line-height:1.15;font-weight:600}
-.byline{margin:16px 0 0;font-size:14px;color:var(--steel);letter-spacing:.03em}
-.disclosure-note{margin:26px 0 0;padding:14px 18px;background:#EFECE2;border-left:4px solid var(--brass);font-size:14.5px;color:#4a4b41;border-radius:0 4px 4px 0}
-article.post .body{margin-top:34px}
-article.post .body p{margin:0 0 20px}
-article.post .body h2{font-size:26px;margin:38px 0 14px;font-weight:600}
-article.post .body h3{font-size:20px;margin:28px 0 10px;font-weight:600}
-article.post .body ul,article.post .body ol{margin:0 0 20px 24px}
-article.post .body li{margin-bottom:8px}
-.pick{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:20px 22px;margin:26px 0}
-.pick .eyebrow{color:var(--olive)}
-.pick p{margin:8px 0 0}
-hr.sep{border:none;border-top:1px solid var(--rule);margin:44px 0}
-
-/* generic page */
-.page{padding:56px 0 40px}
-.page h1{font-size:clamp(30px,4.6vw,42px);font-weight:600;margin-bottom:24px}
-.page h2{font-size:24px;margin:32px 0 12px;font-weight:600}
-.page p{margin:0 0 18px}
-.page ul{margin:0 0 18px 24px}
-
-/* footer */
-footer.site{border-top:1px solid var(--rule);margin-top:40px;background:#EFECE2}
-.foot{padding:34px 0 40px;font-size:14.5px;color:#4a4b41}
-.foot .assoc{font-weight:700;color:var(--olive)}
-.foot nav{margin:12px 0}
-.foot nav a{margin-right:18px;color:var(--olive)}
-@media (max-width:560px){nav.main a{margin-left:0;margin-right:16px}}
-
-.quick-picks{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--brass);border-radius:6px;padding:18px 20px 8px;margin:26px 0 0}
-.quick-picks ul{list-style:none;margin:8px 0 0;padding:0}
-.quick-picks li{padding:14px 0;border-top:1px solid var(--rule);display:flex;flex-direction:column;align-items:flex-start;gap:4px}
-.quick-picks li:first-child{border-top:none;padding-top:2px}
-.quick-picks li strong{font-size:16.5px;line-height:1.35}
-.quick-picks li span{font-size:15.5px;color:#4a4b41;line-height:1.5}
-a.cta{display:inline-block;margin-top:8px;padding:11px 16px;background:var(--olive);color:#F6F5F0;text-decoration:none;font:700 13.5px/1 'Karla',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;border:2px solid var(--olive)}
-a.cta:hover,a.cta:focus-visible{background:var(--brass);border-color:var(--brass);color:#fff}
-.related{margin:36px 0 0}
-.related h2{font-size:26px;margin:0 0 14px;font-weight:600}
-.related ul{margin:0 0 8px 20px}
-.related li{margin-bottom:8px}
-.pick ul.kit{list-style:none;margin:12px 0 0;padding:0}
-.pick ul.kit li{margin:0 0 16px;padding-bottom:16px;border-bottom:1px solid var(--rule)}
-.pick ul.kit li:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
-.fineprint{margin:18px 0 0;font-size:15px;color:#4a4b41}
-
-.card-icon{display:flex;width:36px;height:36px;align-items:center;justify-content:center;border:1px solid var(--rule);border-radius:50%;background:var(--porcelain)}
-.card-icon svg{display:block}
-.holiday{padding:8px 0 6px}
-.holiday h2{font-size:clamp(28px,4vw,36px);font-weight:600}
-.holiday-lede{margin-top:8px;max-width:54ch;color:#3c3d34}
-.holiday-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
-.holiday-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--rule);border-radius:6px;overflow:hidden;text-decoration:none;color:inherit;height:100%}
-.holiday-card:hover{border-color:var(--brass)}
-.holiday-card:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
-.holiday-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;background:#e8e2d4}
-.holiday-card .pad{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
-.holiday-card .holiday-title{font-family:'Zilla Slab',serif;font-size:21px;line-height:1.25;font-weight:600;color:var(--ink)}
-.holiday-card p{font-size:15px;line-height:1.5;color:#4a4b41;margin:0}
-@media (max-width:760px){.holiday-grid{grid-template-columns:1fr}}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; overflow-x: clip; scrollbar-color: var(--color-rule-2) var(--color-paper); }
+body {
+  overflow-x: clip;
+  background: var(--color-paper);
+  color: var(--color-ink-2);
+  font: 400 1.125rem/1.55 var(--font-body);
+  font-optical-sizing: auto;
+  font-variant-numeric: oldstyle-nums;
+  text-rendering: optimizeLegibility;
+}
+img { max-width: 100%; height: auto; }
+a { color: var(--color-ink); text-decoration-thickness: 1px; text-decoration-color: var(--color-rule-2); text-underline-offset: 0.18em; }
+a:hover { text-decoration-color: var(--color-accent); }
+a:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+::selection { background: color-mix(in oklab, var(--color-accent) 28%, var(--color-paper)); color: var(--color-ink); }
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: var(--display-weight);
+  font-variation-settings: "wdth" 75, "opsz" 96;
+  letter-spacing: var(--tracking-display);
+  color: var(--color-ink);
+  font-variant-numeric: lining-nums tabular-nums;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  min-width: 0;
+  line-height: 0.96;
+}
+.wrap { max-width: var(--wrap); margin-inline: auto; padding-inline: clamp(20px, 4vw, 40px); }
+.skip {
+  position: relative;
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin: 12px 0 4px;
+  padding: 12px 16px;
+  min-height: 44px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-variation-settings: "opsz" 12, "wdth" 100;
+  font-size: 1rem;
+  letter-spacing: 0;
+  text-decoration: none;
+}
+.skip:not(:focus):not(:focus-visible) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+header.site { background: var(--color-paper); border-bottom: var(--rule-heavy) solid var(--color-ink); }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px 28px; padding-block: 14px; flex-wrap: wrap; }
+.wordmark {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-variation-settings: "wdth" 75, "opsz" 96;
+  font-size: clamp(1.35rem, 2vw, 1.6rem);
+  letter-spacing: var(--tracking-display);
+  line-height: 1;
+  color: var(--color-ink);
+  text-decoration: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.wordmark:hover { text-decoration: none; color: var(--color-ink); }
+nav.main { display: flex; flex-wrap: wrap; gap: 4px 8px; }
+nav.main a {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-variation-settings: "opsz" 12, "wdth" 100;
+  font-size: 1rem;
+  letter-spacing: 0;
+  text-transform: none;
+  text-decoration: none;
+  color: var(--color-ink);
+  min-height: 44px;
+  padding: 10px 8px;
+  display: inline-flex;
+  align-items: center;
+  border-bottom: 2px solid transparent;
+}
+nav.main a:hover, nav.main a[aria-current="page"] { border-bottom-color: var(--color-accent); text-decoration: none; }
+.hero { padding: 18px 0 4px; }
+.hero h1 { font-size: clamp(2.35rem, 4.6vw, 3.7rem); max-width: 18em; }
+.lede {
+  margin-top: 18px;
+  max-width: 38rem;
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: clamp(1.2rem, 1.6vw, 1.4rem);
+  line-height: 1.4;
+  color: var(--color-ink);
+  text-wrap: pretty;
+}
+.section { padding: 36px 0 8px; }
+.section h2 {
+  font-size: clamp(1.7rem, 2.6vw, 2.15rem);
+  border-top: var(--rule-heavy) solid var(--color-ink);
+  padding-top: 14px;
+  scroll-margin-top: 16px;
+}
+.section h2:focus { outline: 3px solid var(--color-focus); outline-offset: 4px; }
+.section-lede { margin-top: 12px; max-width: 40rem; color: var(--color-ink); text-wrap: pretty; }
+.holiday-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 32px;
+  margin-top: 22px;
+}
+.holiday-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: inherit;
+  text-decoration: none;
+  min-width: 0;
+}
+.holiday-item picture { display: block; background: var(--color-paper-3); }
+.holiday-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent);
+  outline-offset: -1px;
+}
+.holiday-copy { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.holiday-item h3 {
+  font-size: clamp(1.35rem, 1.8vw, 1.65rem);
+  line-height: 1;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--color-rule-2);
+  text-underline-offset: 0.16em;
+}
+.holiday-item:hover h3 { text-decoration-color: var(--color-accent); }
+.price, .cat, .more {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-variation-settings: "opsz" 12, "wdth" 100;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.3;
+  color: var(--color-ink);
+}
+.holiday-copy p:last-child { color: var(--color-ink-2); font-size: 1.05rem; line-height: 1.45; text-wrap: pretty; }
+.guides { padding-bottom: 12px; }
+.shelf { list-style: none; margin: 18px 0 0; padding: 0; }
+.guide {
+  position: relative;
+  display: grid;
+  grid-template-columns: 8.25rem minmax(0, 0.95fr) minmax(0, 1.15fr);
+  column-gap: 28px;
+  row-gap: 10px;
+  align-items: start;
+  padding: 16px 8px 18px;
+  border-top: var(--rule-hair) solid var(--color-rule);
+  color: inherit;
+  text-decoration: none;
+  min-height: 44px;
+}
+.shelf li:last-child .guide { border-bottom: var(--rule-hair) solid var(--color-rule); }
+.guide .cat { grid-column: 1; grid-row: 1 / span 2; align-self: start; padding-top: 0.28rem; }
+.guide .cat.repeat {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.guide h3 {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: clamp(1.25rem, 1.7vw, 1.55rem);
+  line-height: 1.08;
+  padding-bottom: 0.12em;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--color-rule-2);
+  text-underline-offset: 0.14em;
+}
+.guide:hover { background: var(--color-paper-2); }
+.guide:hover h3 { text-decoration-color: var(--color-accent); }
+.guide .blurb {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  margin: 0;
+  color: var(--color-ink-2);
+  font-size: 1.05rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+.guide .more { grid-column: 2; grid-row: 2; }
+footer.site {
+  margin-top: 48px;
+  background: var(--color-paper-2);
+  border-top: var(--rule-heavy) solid var(--color-ink);
+}
+.foot { padding-block: 28px 36px; font-size: 1.05rem; color: var(--color-ink-2); }
+.foot .assoc { color: var(--color-ink); max-width: 46rem; text-wrap: pretty; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 14px 0 12px; }
+.foot nav a {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-variation-settings: "opsz" 12, "wdth" 100;
+  font-size: 1rem;
+  letter-spacing: 0;
+  color: var(--color-ink);
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.foot .copy { text-wrap: pretty; }
+@media (max-width: 860px) {
+  .guide { grid-template-columns: 6.75rem minmax(0, 1fr); padding-inline: 0; }
+  .guide .blurb { grid-column: 2; grid-row: 2; }
+  .guide .more { grid-column: 2; grid-row: 3; }
+  .guide .cat { grid-row: 1 / span 3; }
+}
+@media (max-width: 700px) {
+  .holiday-grid { grid-template-columns: 1fr; }
+  .holiday-item { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .holiday-copy { order: 1; }
+  .holiday-item picture { order: 2; }
+  .hero { padding-top: 16px; }
+  .hero h1 { max-width: none; }
+  .guide { grid-template-columns: minmax(0, 1fr) auto; row-gap: 6px; }
+  .guide h3 { grid-column: 1; grid-row: 1; }
+  .guide .cat { grid-column: 2; grid-row: 1; padding-top: 0.2rem; text-align: end; }
+  .guide .blurb { grid-column: 1 / -1; grid-row: 2; }
+  .guide .more { grid-column: 1 / -1; grid-row: 3; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
 </style>
 </head>
 <body>
-<header class="site"><div class="wrap bar">
-<a class="wordmark" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true"><circle cx="15" cy="15" r="13" stroke="#41502F" stroke-width="2"/><path d="M15 6v9l6 4" stroke="#BE8A2F" stroke-width="2" stroke-linecap="round"/></svg>Counter &amp; Cupboard</a>
+<header class="site"><div class="wrap">
+<a class="skip" href="#guides">Skip to guides</a>
+<div class="bar">
+<a class="wordmark" href="index.html">Counter &amp; Cupboard</a>
 <nav class="main" aria-label="Main">
-<a href="index.html">Guides</a><a href="about.html">About</a><a href="contact.html">Contact</a>
-</nav></div></header>
+<a href="index.html" aria-current="page">Guides</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav></div></div></header>
 <main>
 <section class="hero"><div class="wrap">
-<h1>Plain-spoken guides for the kitchen — and every cupboard after it.</h1>
-<p class="lede">Counter &amp; Cupboard is a small collection of honest buying guides for home cooks and home organizers. No 40-item roundups — just what's worth your counter space, your shelf space, and your money.</p>
-<div class="toolstrip"><svg viewBox="0 0 900 90" fill="none" stroke="#41502F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<g><ellipse cx="90" cy="50" rx="42" ry="20"/><path d="M132 46h38m-38 8h30"/></g>
-<g><path d="M270 20c-14 0-22 10-22 24s8 26 22 26 22-12 22-26-8-24-22-24Z"/><path d="M262 24l4 40m8-40l-4 40m-12-36l8 34"/><path d="M270 70v10"/></g>
-<g><path d="M420 30h70l-8 14h-54l-8-14Z"/><path d="M436 44v22c0 6 4 10 10 10s10-4 10-10V44"/><path d="M455 22c0-6-10-6-10 0"/></g>
-<g><path d="M600 60h72c4 0 6-3 5-7l-4-14c-1-4-4-6-8-6h-58c-4 0-7 2-8 6l-4 14c-1 4 1 7 5 7Z"/><path d="M672 47h20c5 0 8 8 2 10l-20 3"/></g>
-<g><path d="M790 24l44 8-6 10-44-8 6-10Z"/><path d="M828 42l-8 34h-8l6-36"/></g>
-</svg></div>
+<h1>Straight answers on kitchen gear and home storage.</h1>
+<p class="lede">Short, honest buying guides for people who cook and like an organized home. Just what's worth your counter space, your shelf space and your money.</p>
 </div></section>
-<section class="holiday" aria-labelledby="holiday-heading"><div class="wrap">
+<section class="section holiday" aria-labelledby="holiday-heading"><div class="wrap">
 <h2 id="holiday-heading">Holiday Gift Guides</h2>
-<p class="holiday-lede">Three short lists for people who already cook. Prices move, so check before you buy.</p>
+<p class="section-lede">Three short lists for people who already cook. Prices move, so check before you buy.</p>
 <div class="holiday-grid">
-<a class="holiday-card" href="kitchen-stocking-stuffers-under-25.html">
+<a class="holiday-item" href="kitchen-stocking-stuffers-under-25.html">
 <picture>
 <source srcset="images/stocking-stuffers-thumb.webp" type="image/webp">
-<img src="images/stocking-stuffers-thumb.jpg" width="720" height="588" alt="Kitchen towels, a wooden spoon, and a small kettle arranged on a wood counter." loading="lazy">
+<img src="images/stocking-stuffers-thumb.jpg" width="720" height="588" alt="Kitchen towels, a wooden spoon, and a small kettle arranged on a wood counter.">
 </picture>
-<div class="pad"><span class="eyebrow">Under $25</span><span class="holiday-title">Kitchen Stocking Stuffers</span><p>Small tools that fit in a stocking: a peeler, shears, a thermometer, a kettle.</p></div>
+<span class="holiday-copy"><h3>Kitchen Stocking Stuffers</h3><p class="price">Under $25</p><p>Small tools that fit in a stocking: a peeler, shears, a thermometer, a kettle.</p></span>
 </a>
-<a class="holiday-card" href="gifts-for-coffee-lovers-under-50.html">
+<a class="holiday-item" href="gifts-for-coffee-lovers-under-50.html">
 <picture>
 <source srcset="images/coffee-gifts-thumb.webp" type="image/webp">
 <img src="images/coffee-gifts-thumb.jpg" width="720" height="558" alt="Pour-over dripper, hand grinder, coffee cup, and beans on a wood counter." loading="lazy">
 </picture>
-<div class="pad"><span class="eyebrow">Under $50</span><span class="holiday-title">Gifts for Coffee Lovers</span><p>A brewer, a hand grinder, a pour-over set, and a way to boil water.</p></div>
+<span class="holiday-copy"><h3>Gifts for Coffee Lovers</h3><p class="price">Under $50</p><p>A brewer, a hand grinder, a pour-over set, and a way to boil water.</p></span>
 </a>
-<a class="holiday-card" href="cast-iron-gifts.html">
+<a class="holiday-item" href="cast-iron-gifts.html">
 <picture>
 <source srcset="images/cast-iron-gifts-thumb.webp" type="image/webp">
 <img src="images/cast-iron-gifts-thumb.jpg" width="720" height="585" alt="Cast iron skillet with a red scraper, oil bottle, and chainmail scrubber." loading="lazy">
 </picture>
-<div class="pad"><span class="eyebrow">For a new pan</span><span class="holiday-title">Cast Iron Gifts</span><p>Scrapers, a scrubber, a handle sleeve, oil, a lid, and a trivet.</p></div>
+<span class="holiday-copy"><h3>Cast Iron Gifts</h3><p class="price">For a new pan</p><p>Scrapers, a scrubber, a handle sleeve, oil, a lid, and a trivet.</p></span>
 </a>
 </div>
 </div></section>
-<section class="wrap"><div class="grid">
-<div class="card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#41502F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="10" width="17" height="9.5" rx="1.2"/><path d="M12 10v9.5M3.5 14.2h17"/><path d="M12 10c-1.1-2.4-4-3-5-1.5S10.4 10 12 10s3.6.1 4.4-1.5S13.1 7.6 12 10z"/></svg></span><span class="eyebrow">Gifts</span>
-<h3><a href="kitchen-stocking-stuffers-under-25.html">Kitchen Stocking Stuffers Under $25</a></h3>
-<p>Small tools for a home cook: a peeler, shears, a thermometer, a kettle, and a few organizers that actually fit in a stocking. Prices move, so check before you buy.</p>
-<a class="more" href="kitchen-stocking-stuffers-under-25.html">Read the guide &rarr;</a></div>
-<div class="card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#41502F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h8.2v7.2A3.2 3.2 0 0 1 11 18.4H9.2A3.2 3.2 0 0 1 6 15.2V8z"/><path d="M14.2 10.2h1.7a2.1 2.1 0 0 1 0 4.2h-1.7"/></svg></span><span class="eyebrow">Gifts</span>
-<h3><a href="gifts-for-coffee-lovers-under-50.html">Gifts for Coffee Lovers Under $50</a></h3>
-<p>A brewer, a hand grinder, a pour-over set, a scale, and a kettle — sized for a coffee gift, not a counter-hogging machine. Prices move, so check before you buy.</p>
-<a class="more" href="gifts-for-coffee-lovers-under-50.html">Read the guide &rarr;</a></div>
-<div class="card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#41502F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="10" r="5.2"/><path d="M11 15.2v4.3"/></svg></span><span class="eyebrow">Gifts</span>
-<h3><a href="cast-iron-gifts.html">Gifts for Someone Who Just Got a Cast Iron Pan</a></h3>
-<p>Scrapers, a chainmail scrubber, seasoning oil, a handle sleeve, a lid, and a trivet. The pan is already theirs. These are the pieces that keep it in use.</p>
-<a class="more" href="cast-iron-gifts.html">Read the guide &rarr;</a></div>
-<div class="card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#41502F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="14" rx="5.4" ry="3.1"/><path d="M14.4 13.2H20"/></svg></span><span class="eyebrow">Cookware</span>
-<h3><a href="cast-iron-vs-nonstick.html">Cast Iron vs. Nonstick: Which Skillet Should You Buy First?</a></h3>
-<p>If you only own one skillet, it should earn its spot. Here's how the two classics actually compare on a weeknight.</p>
-<a class="more" href="cast-iron-vs-nonstick.html">Read the guide &rarr;</a></div>
-<div class="card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#41502F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 4.5 7 16.2"/><path d="M15.5 4.5c.9.7.2 2.2-1.2 3.6L7 16.2"/><path d="M4.5 19h7"/></svg></span><span class="eyebrow">Knives</span>
-<h3><a href="choosing-a-chefs-knife.html">How to Choose a Chef's Knife (Without Spending $200)</a></h3>
-<p>The knife matters less than knife people say — and more than beginners think. What to look for, and where the money actually goes.</p>
-<a class="more" href="choosing-a-chefs-knife.html">Read the guide &rarr;</a></div>
-<div class="card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#41502F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11h7.2v5.2a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3V11z"/><path d="M15.2 12.2c1.6-.6 3.4-.2 4 1.2"/><path d="M10.2 11V8.2h3.2"/></svg></span><span class="eyebrow">Coffee</span>
-<h3><a href="small-kitchen-coffee-setup.html">The Small-Kitchen Coffee Setup: Great Coffee in Four Square Feet</a></h3>
-<p>You don't need an espresso machine the size of a microwave. You need a grinder, one good brewer, and a kettle you like.</p>
-<a class="more" href="small-kitchen-coffee-setup.html">Read the guide &rarr;</a></div>
-<div class="card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#41502F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19.2h14"/><path d="M8 19.2V9.2h5.2l2.8 4.6v5.4"/><circle cx="10.4" cy="7" r="1.8"/></svg></span><span class="eyebrow">Baking</span>
-<h3><a href="stand-mixer-or-hand-mixer.html">Stand Mixer or Hand Mixer? An Honest Guide for Home Bakers</a></h3>
-<p>The stand mixer is a wonderful machine that many kitchens don't need. Here's how to tell which kitchen is yours.</p>
-<a class="more" href="stand-mixer-or-hand-mixer.html">Read the guide &rarr;</a></div>
-<div class="card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#41502F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6.5h8V9H8z"/><rect x="6.8" y="9" width="10.4" height="9" rx="1"/></svg></span><span class="eyebrow">Storage</span>
-<h3><a href="glass-vs-plastic-food-storage.html">Glass vs. Plastic Food Storage: What to Actually Buy</a></h3>
-<p>The container drawer is where good intentions go to warp and stain. Here's the setup that ends the chaos.</p>
-<a class="more" href="glass-vs-plastic-food-storage.html">Read the guide &rarr;</a></div>
-<div class="card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#41502F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16M6.2 7v10M17.8 7v10"/></svg></span><span class="eyebrow">Organization</span>
-<h3><a href="pantry-organization-that-lasts.html">Pantry Organization That Survives Real Life</a></h3>
-<p>Anyone can make a pantry beautiful for a photo. The trick is a system that still works after three chaotic weeknights.</p>
-<a class="more" href="pantry-organization-that-lasts.html">Read the guide &rarr;</a></div>
-<div class="card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#41502F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.2a1.7 1.7 0 1 1 1.7 1.7c-.9 0-1.7.5-1.7 1.7"/><path d="M12 9.6 5.8 15.2h12.4L12 9.6z"/></svg></span><span class="eyebrow">Organization</span>
-<h3><a href="closet-organization-renters-budget.html">Closet Organization on a Renter's Budget</a></h3>
-<p>No drilling, no custom systems, no landlord conversations. How to roughly double a closet with what is typically about $100 of removable gear.</p>
-<a class="more" href="closet-organization-renters-budget.html">Read the guide &rarr;</a></div>
-<div class="card"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#41502F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="1.2"/><path d="M4 9.3h16M4 14.6h16M10.6 12h2.8"/></svg></span><span class="eyebrow">Organization</span>
-<h3><a href="taming-the-junk-drawer.html">Taming the Junk Drawer (and Every Drawer After It)</a></h3>
-<p>You don't eliminate the junk drawer. You give it borders. A method for the messiest drawer in the house — and all the rest.</p>
-<a class="more" href="taming-the-junk-drawer.html">Read the guide &rarr;</a></div>
+<section class="section guides" aria-labelledby="guides"><div class="wrap">
+<h2 id="guides" tabindex="-1">Guides</h2>
+<ul class="shelf">
+<li><a class="guide" href="cast-iron-vs-nonstick.html"><span class="cat">Cookware</span><h3>Cast Iron vs. Nonstick: Which Skillet Should You Buy First?</h3><span class="more">Read the guide</span><p class="blurb">If you only own one skillet, it should earn its spot. Here's how the two classics actually compare on a weeknight.</p></a></li>
+<li><a class="guide" href="choosing-a-chefs-knife.html"><span class="cat">Knives</span><h3>How to Choose a Chef's Knife (Without Spending $200)</h3><span class="more">Read the guide</span><p class="blurb">Your knife matters less than enthusiasts claim, and more than beginners think. What to look for, and where the money actually goes.</p></a></li>
+<li><a class="guide" href="small-kitchen-coffee-setup.html"><span class="cat">Coffee</span><h3>The Small-Kitchen Coffee Setup: Great Coffee in Four Square Feet</h3><span class="more">Read the guide</span><p class="blurb">You don't need an espresso machine the size of a microwave. You need a grinder, one good brewer, and a kettle you like.</p></a></li>
+<li><a class="guide" href="stand-mixer-or-hand-mixer.html"><span class="cat">Baking</span><h3>Stand Mixer or Hand Mixer? An Honest Guide for Home Bakers</h3><span class="more">Read the guide</span><p class="blurb">The stand mixer is a wonderful machine that many kitchens don't need. Here's how to tell which kitchen is yours.</p></a></li>
+<li><a class="guide" href="glass-vs-plastic-food-storage.html"><span class="cat">Storage</span><h3>Glass vs. Plastic Food Storage: What to Actually Buy</h3><span class="more">Read the guide</span><p class="blurb">The container drawer is where good intentions go to warp and stain. Here's the setup that ends the chaos.</p></a></li>
+<li><a class="guide" href="pantry-organization-that-lasts.html"><span class="cat">Organization</span><h3>Pantry Organization That Survives Real Life</h3><span class="more">Read the guide</span><p class="blurb">Anyone can make a pantry beautiful for a photo. The trick is a system that still works after three chaotic weeknights.</p></a></li>
+<li><a class="guide" href="closet-organization-renters-budget.html"><span class="cat repeat">Organization</span><h3>Closet Organization on a Renter's Budget</h3><span class="more">Read the guide</span><p class="blurb">No drilling, no custom systems, no landlord conversations. How to nearly double your closet space with about $100 of removable gear.</p></a></li>
+<li><a class="guide" href="taming-the-junk-drawer.html"><span class="cat repeat">Organization</span><h3>Taming the Junk Drawer (and Every Drawer After It)</h3><span class="more">Read the guide</span><p class="blurb">You don't eliminate the junk drawer. You give it borders. A method for the messiest drawer in the house — and all the rest.</p></a></li>
+</ul>
 </div></section>
 </main>
 <footer class="site"><div class="wrap foot">
 <p class="assoc">As an Amazon Associate I earn from qualifying purchases.</p>
-<nav aria-label="Footer"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="disclosure.html">Affiliate Disclosure</a><a href="privacy.html">Privacy Policy</a></nav>
-<p>&copy; 2026 Counter &amp; Cupboard. All opinions are our own.</p>
+<nav aria-label="Footer"><a href="#guides">Guides</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="disclosure.html">Affiliate Disclosure</a><a href="privacy.html">Privacy Policy</a></nav>
+<p class="copy">&copy; 2026 Counter &amp; Cupboard. All opinions are our own.</p>
 </div></footer>
 </body>
 </html>
