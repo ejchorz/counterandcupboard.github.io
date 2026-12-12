@@ -73,11 +73,11 @@ nav.main a:hover{color:var(--brass)}
 .card .more:hover{color:var(--brass)}
 
 /* article */
-article.post{padding:56px 0 30px}
+article.post{padding:28px 0 30px}
 article.post .eyebrow{margin-bottom:14px;display:block}
 article.post h1{font-size:clamp(30px,4.6vw,44px);line-height:1.15;font-weight:600}
 .byline{margin:16px 0 0;font-size:14px;color:var(--steel);letter-spacing:.03em}
-.disclosure-note{margin:26px 0 0;padding:14px 18px;background:#EFECE2;border-left:4px solid var(--brass);font-size:14.5px;color:#4a4b41;border-radius:0 4px 4px 0}
+.disclosure-note{margin:14px 0 0;padding:8px 12px;background:#EFECE2;border-left:4px solid var(--brass);font-size:14px;line-height:1.45;color:#4a4b41;border-radius:0 4px 4px 0}
 article.post .body{margin-top:34px}
 article.post .body p{margin:0 0 20px}
 article.post .body h2{font-size:26px;margin:38px 0 14px;font-weight:600}
@@ -104,12 +104,18 @@ footer.site{border-top:1px solid var(--rule);margin-top:40px;background:#EFECE2}
 .foot nav a{margin-right:18px;color:var(--olive)}
 @media (max-width:560px){nav.main a{margin-left:0;margin-right:16px}}
 
-.quick-picks{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--brass);border-radius:6px;padding:18px 20px 8px;margin:26px 0 0}
-.quick-picks ul{list-style:none;margin:8px 0 0;padding:0}
-.quick-picks li{padding:14px 0;border-top:1px solid var(--rule);display:flex;flex-direction:column;align-items:flex-start;gap:4px}
-.quick-picks li:first-child{border-top:none;padding-top:2px}
+.quick-picks{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--brass);border-radius:6px;padding:12px 16px 4px;margin:12px 0 0}
+.quick-picks-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap}
+.checked{font-size:13px;line-height:1.3;color:var(--steel);letter-spacing:.02em}
+.quick-picks ul{list-style:none;margin:6px 0 0;padding:0}
+.quick-picks li{padding:12px 0;border-top:1px solid var(--rule);display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.quick-picks li.top-pick{background:#F3F1E8;border:1px solid var(--rule);border-left:3px solid var(--brass);border-radius:4px;margin:8px 0 2px;padding:10px 12px 12px}
+.quick-picks li.top-pick + li{border-top:none}
 .quick-picks li strong{font-size:16.5px;line-height:1.35}
-.quick-picks li span{font-size:15.5px;color:#4a4b41;line-height:1.5}
+.quick-picks li span{font-size:15.5px;color:#4a4b41;line-height:1.45}
+.quick-picks li span.pick-label{font:700 11px/1 'Karla',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+.quick-picks li strong a:hover,article.post .body h3 a:hover{color:var(--brass)}
+article.post .body h3 a{text-underline-offset:3px}
 a.cta{display:inline-block;margin-top:8px;padding:11px 16px;background:var(--olive);color:#F6F5F0;text-decoration:none;font:700 13.5px/1 'Karla',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;border:2px solid var(--olive)}
 a.cta:hover,a.cta:focus-visible{background:var(--brass);border-color:var(--brass);color:#fff}
 .related{margin:36px 0 0}
@@ -133,7 +139,7 @@ a.cta:hover,a.cta:focus-visible{background:var(--brass);border-color:var(--brass
       "headline": "Kitchen Stocking Stuffers Under $25",
       "description": "Small gifts for a home cook: a peeler, shears, a thermometer, a kettle, and a few organizers that fit a stocking. Prices change, so check before you buy.",
       "datePublished": "2026-11-11",
-      "dateModified": "2026-11-11",
+      "dateModified": "2026-12-12",
       "author": {
         "@type": "Organization",
         "name": "Counter & Cupboard",
@@ -178,58 +184,55 @@ a.cta:hover,a.cta:focus-visible{background:var(--brass);border-color:var(--brass
 <article class="post"><div class="narrow">
 <span class="eyebrow">Gifts</span>
 <h1>Kitchen Stocking Stuffers Under $25</h1>
+<p class="byline">By the Counter &amp; Cupboard kitchen &middot; November&nbsp;2026</p>
+<p class="disclosure-note">We may earn a commission if you buy through a link on this page, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. <a href="disclosure.html">Full disclosure</a>.</p>
+<div class="quick-picks">
+<div class="quick-picks-head"><span class="eyebrow">Quick picks</span><span class="checked">Checked Dec 12, 2026</span></div>
+<ul>
+<li class="top-pick"><span class="pick-label">Top pick</span><strong><a href="https://www.amazon.com/dp/B00004OCIP?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">OXO Good Grips swivel peeler</a></strong><span>The dull peeler is the one people actually replace. Soft grip, swivel blade, a hole so it can hang.</span><a class="cta" href="https://www.amazon.com/dp/B00004OCIP?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></li>
+<li><strong><a href="https://www.amazon.com/dp/B01IHHLB3W?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">TempPro TempSwift instant-read thermometer</a></strong><span>A folding thermometer for the roast you would otherwise guess at. Backlit, and it can live on the fridge.</span><a class="cta" href="https://www.amazon.com/dp/B01IHHLB3W?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></li>
+<li><strong><a href="https://www.amazon.com/dp/B00F9U0T52?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Mr. Coffee Flintshire whistling kettle, 1.75 quart</a></strong><span>The everyday boil for a French press or tea. Not a gooseneck — pour-over wants the kettle on the coffee guide.</span><a class="cta" href="https://www.amazon.com/dp/B00F9U0T52?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></li>
+</ul></div>
+<p class="fineprint">These are fit-for-purpose picks, not a hands-on test. We have not cooked with every item on this page. Prices move — check the current price before you count on a $25 stocking.</p>
 <figure class="guide-hero"><picture>
 <source srcset="images/stocking-stuffers.webp" type="image/webp">
 <img src="images/stocking-stuffers.jpg" width="864" height="705" alt="Kitchen towels tied with red ribbon, a wooden spoon, a small black kettle, and a pine sprig on a light wood counter." loading="eager">
 </picture></figure>
-<p class="byline">By the Counter &amp; Cupboard kitchen &middot; November 2026</p>
-<p class="disclosure-note">This guide contains affiliate links. If you buy something through one of them, we may earn a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. <a href="disclosure.html">Full disclosure here.</a></p>
-<p class="fineprint">These are fit-for-purpose picks, not a hands-on test. We have not cooked with every item on this page. Prices move — check the current price before you count on a $25 stocking.</p>
-<div class="quick-picks"><span class="eyebrow">Quick picks</span>
-<ul>
-<li><strong>OXO Good Grips swivel peeler</strong><span>The dull peeler is the one people actually replace. Soft grip, swivel blade, a hole so it can hang.</span><a class="cta" href="https://www.amazon.com/dp/B00004OCIP?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></li>
-<li><strong>TempPro TempSwift instant-read thermometer</strong><span>A folding thermometer for the roast you would otherwise guess at. Backlit, and it can live on the fridge.</span><a class="cta" href="https://www.amazon.com/dp/B01IHHLB3W?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></li>
-<li><strong>Mr. Coffee Flintshire whistling kettle, 1.75 quart</strong><span>The everyday boil for a French press or tea. Not a gooseneck — pour-over wants the kettle on the coffee guide.</span><a class="cta" href="https://www.amazon.com/dp/B00F9U0T52?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></li>
-</ul></div>
 
 <div class="body">
-<p>A stocking is a bad place for a stand mixer and a good place for the tool someone reaches for on a Tuesday. This list stays in the lanes the rest of the site already cares about: a skillet, a knife, coffee, and the drawers and cupboards around them. Eight picks. Each one is small.</p>
-<p>Every product below was a live Amazon listing when this page was published in November 2026, and each one was listed under $25 that day. That is not a promise about tomorrow. A few sit close to the line — the shears, the chainmail pad, and the kettle especially. If one has drifted over, skip it.</p>
+<p>A stocking is a bad place for a stand mixer and a good place for the tool someone reaches for on a Tuesday. This list stays in the lanes the rest of the site already cares about: a skillet, a knife, coffee, and the drawers and cupboards around them. Seven picks. Each one is small.</p>
+<p>Every product below was a live Amazon listing when this page was published in November 2026, and each one was listed under $25 that day. That is not a promise about tomorrow. A few sit close to the line — the shears and the kettle especially. If one has drifted over, skip it.</p>
 
 <h2>For the cooking</h2>
-<h3>OXO Good Grips swivel peeler</h3>
+<h3><a href="https://www.amazon.com/dp/B00004OCIP?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">OXO Good Grips swivel peeler</a></h3>
 <p>The peeler in most drawers is dull, and a dull peeler is how a carrot loses its shoulders. This one has a soft grip, a swiveling blade, and a hole in the handle so it can hang instead of disappearing under the spatulas. It is the least glamorous gift here and the one most likely to get used this week.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B00004OCIP?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B00004OCIP?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
-<h3>TempPro TempSwift instant-read thermometer</h3>
+<h3><a href="https://www.amazon.com/dp/B01IHHLB3W?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">TempPro TempSwift instant-read thermometer</a></h3>
 <p>Guessing is how a holiday roast goes dry. A folding instant-read thermometer is the small tool that replaces the guess. This TempPro model is the compact one: a backlit screen, a probe that folds away, and a magnet so it can live on the fridge between meals. We are not reporting a test of its speed or accuracy. The reason it is here is the form — pocketable, readable, and easy to put back — which is what makes a thermometer actually get used.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B01IHHLB3W?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B01IHHLB3W?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
-<h3>OXO Good Grips spring-loaded poultry shears</h3>
+<h3><a href="https://www.amazon.com/dp/B000PGG7ZQ?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">OXO Good Grips spring-loaded poultry shears</a></h3>
 <p>Shears are how you break down a chicken without asking the chef's knife to cut bone. These are spring-loaded, with a lock for the drawer and blades that come apart for washing. They do not replace the knife in our <a href="choosing-a-chefs-knife.html">chef's knife guide</a>. They keep that knife off the joint.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B000PGG7ZQ?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B000PGG7ZQ?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
-<h2>For the baking, and the pan</h2>
-<h3>OXO Good Grips 2-piece silicone spatula set</h3>
+<h2>For the baking</h2>
+<h3><a href="https://www.amazon.com/dp/B088MMQMX7?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">OXO Good Grips 2-piece silicone spatula set</a></h3>
 <p>A jar spatula and a smaller saucepan spatula. Flexible edges for getting batter out of a bowl and sauce out of a pan, in silicone rather than metal, which matters if the cook also owns the nonstick pan from the <a href="cast-iron-vs-nonstick.html">skillet guide</a>. Two sizes, because one spatula is never the right length for both a jar and a pot of gravy.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B088MMQMX7?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B088MMQMX7?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
-<h3>OXO Good Grips multi-purpose scraper and chopper</h3>
+<h3><a href="https://www.amazon.com/dp/B00004OCNJ?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">OXO Good Grips multi-purpose scraper and chopper</a></h3>
 <p>A bench scraper earns its keep the week someone bakes: dividing dough, lifting a chopped onion off the board, scraping the counter. This one is stainless steel, with a soft grip and inch marks on the blade. If the gift is for a baker who is still deciding on a mixer, the <a href="stand-mixer-or-hand-mixer.html">mixer guide</a> is the longer conversation. The scraper fits in the stocking either way.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B00004OCNJ?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
-
-<h3>Lodge chainmail scrubbing pad</h3>
-<p>Cast iron stays pleasant only if someone actually cleans it. The ritual in the <a href="cast-iron-vs-nonstick.html">skillet guide</a> is short: rinse it warm, dry it on the burner, wipe on a drop of oil. A chainmail pad is the tool for the stuck-on bit, with a silicone grip in the middle. Lodge makes this one for its own pans. It is the pick most likely to bump the top of a $25 stocking, so look at the price before you commit.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B07FRVWBYT?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B00004OCNJ?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
 <h2>For the cupboard, and the kettle</h2>
-<h3>OXO Good Grips magnetic clips, set of four</h3>
+<h3><a href="https://www.amazon.com/dp/B00MND6P74?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">OXO Good Grips magnetic clips, set of four</a></h3>
 <p>Open bags are how a tidy pantry falls apart: the flour, the coffee, the frozen peas. Four magnetic clips close a bag and then stick to the fridge, which is where a clip has to live or it vanishes. They are not a pantry system. For that, start with <a href="pantry-organization-that-lasts.html">pantry organization that lasts</a>. Clips are the stocking-sized piece of it.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B00MND6P74?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B00MND6P74?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
-<h3>Mr. Coffee Flintshire 1.75-quart whistling kettle</h3>
+<h3><a href="https://www.amazon.com/dp/B00F9U0T52?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Mr. Coffee Flintshire 1.75-quart whistling kettle</a></h3>
 <p>The <a href="small-kitchen-coffee-setup.html">coffee guide</a> says any kettle works for a French press, and a gooseneck is what pour-over wants. This is the first of those: a brushed stainless whistling kettle for the stove, 1.75 quarts, for boiling water. It is not a gooseneck, and it will not give you a slow pour onto a dripper. If that is the brew method, use the Hario kettle on the coffee guide, and expect it to sit above a stocking budget. This one is the everyday boil.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B00F9U0T52?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B00F9U0T52?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
 <h2>Bottom line</h2>
 <p>Give the tool they will use on a normal Tuesday, and check the price the morning you buy. If you want the longer version of the skillet, the knife, or the coffee setup, send one of the guides below with the gift.</p>
