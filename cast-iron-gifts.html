@@ -72,11 +72,11 @@ nav.main a:hover{color:var(--brass)}
 .card .more:hover{color:var(--brass)}
 
 /* article */
-article.post{padding:56px 0 30px}
+article.post{padding:28px 0 30px}
 article.post .eyebrow{margin-bottom:14px;display:block}
 article.post h1{font-size:clamp(30px,4.6vw,44px);line-height:1.15;font-weight:600}
 .byline{margin:16px 0 0;font-size:14px;color:var(--steel);letter-spacing:.03em}
-.disclosure-note{margin:26px 0 0;padding:14px 18px;background:#EFECE2;border-left:4px solid var(--brass);font-size:14.5px;color:#4a4b41;border-radius:0 4px 4px 0}
+.disclosure-note{margin:14px 0 0;padding:8px 12px;background:#EFECE2;border-left:4px solid var(--brass);font-size:14px;line-height:1.45;color:#4a4b41;border-radius:0 4px 4px 0}
 article.post .body{margin-top:34px}
 article.post .body p{margin:0 0 20px}
 article.post .body h2{font-size:26px;margin:38px 0 14px;font-weight:600}
@@ -103,12 +103,18 @@ footer.site{border-top:1px solid var(--rule);margin-top:40px;background:#EFECE2}
 .foot nav a{margin-right:18px;color:var(--olive)}
 @media (max-width:560px){nav.main a{margin-left:0;margin-right:16px}}
 
-.quick-picks{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--brass);border-radius:6px;padding:18px 20px 8px;margin:26px 0 0}
-.quick-picks ul{list-style:none;margin:8px 0 0;padding:0}
-.quick-picks li{padding:14px 0;border-top:1px solid var(--rule);display:flex;flex-direction:column;align-items:flex-start;gap:4px}
-.quick-picks li:first-child{border-top:none;padding-top:2px}
+.quick-picks{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--brass);border-radius:6px;padding:12px 16px 4px;margin:12px 0 0}
+.quick-picks-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap}
+.checked{font-size:13px;line-height:1.3;color:var(--steel);letter-spacing:.02em}
+.quick-picks ul{list-style:none;margin:6px 0 0;padding:0}
+.quick-picks li{padding:12px 0;border-top:1px solid var(--rule);display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.quick-picks li.top-pick{background:#F3F1E8;border:1px solid var(--rule);border-left:3px solid var(--brass);border-radius:4px;margin:8px 0 2px;padding:10px 12px 12px}
+.quick-picks li.top-pick + li{border-top:none}
 .quick-picks li strong{font-size:16.5px;line-height:1.35}
-.quick-picks li span{font-size:15.5px;color:#4a4b41;line-height:1.5}
+.quick-picks li span{font-size:15.5px;color:#4a4b41;line-height:1.45}
+.quick-picks li span.pick-label{font:700 11px/1 'Karla',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+.quick-picks li strong a:hover,article.post .body h3 a:hover{color:var(--brass)}
+article.post .body h3 a{text-underline-offset:3px}
 a.cta{display:inline-block;margin-top:8px;padding:11px 16px;background:var(--olive);color:#F6F5F0;text-decoration:none;font:700 13.5px/1 'Karla',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;border-radius:4px;border:2px solid var(--olive)}
 a.cta:hover,a.cta:focus-visible{background:var(--brass);border-color:var(--brass);color:#fff}
 .related{margin:36px 0 0}
@@ -132,7 +138,7 @@ a.cta:hover,a.cta:focus-visible{background:var(--brass);border-color:var(--brass
       "headline": "Gifts for Someone Who Just Got a Cast Iron Pan",
       "description": "Gifts for a new cast iron skillet: scrapers, a chainmail scrubber, seasoning spray, a handle sleeve, a lid, and a trivet. Prices change, so check before you buy.",
       "datePublished": "2026-11-11",
-      "dateModified": "2026-11-11",
+      "dateModified": "2026-12-12",
       "author": {
         "@type": "Organization",
         "name": "Counter & Cupboard",
@@ -177,49 +183,50 @@ a.cta:hover,a.cta:focus-visible{background:var(--brass);border-color:var(--brass
 <article class="post"><div class="narrow">
 <span class="eyebrow">Gifts</span>
 <h1>Gifts for Someone Who Just Got a Cast Iron Pan</h1>
+<p class="byline">By the Counter &amp; Cupboard kitchen &middot; November&nbsp;2026</p>
+<p class="disclosure-note">We may earn a commission if you buy through a link on this page, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. <a href="disclosure.html">Full disclosure</a>.</p>
+<div class="quick-picks">
+<div class="quick-picks-head"><span class="eyebrow">Quick picks</span><span class="checked">Checked Dec 12, 2026</span></div>
+<ul>
+<li class="top-pick"><span class="pick-label">Top pick</span><strong><a href="https://www.amazon.com/dp/B0039UU9UO?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Lodge pan scrapers, two-pack</a></strong><span>The first tool for stuck food, after the pan has cooled. Plastic, so keep it off a hot skillet.</span><a class="cta" href="https://www.amazon.com/dp/B0039UU9UO?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></li>
+<li><strong><a href="https://www.amazon.com/dp/B004QM8W0I?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Lodge silicone hot handle holder</a></strong><span>A sleeve for a handle that is hotter than it looks. Listed for skillets 9 inches and up.</span><a class="cta" href="https://www.amazon.com/dp/B004QM8W0I?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></li>
+<li><strong><a href="https://www.amazon.com/dp/B00J9QVVG8?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Lodge seasoning spray, 8 ounces</a></strong><span>Canola oil in a spray, for the wipe after washing. It is oil, not a coating.</span><a class="cta" href="https://www.amazon.com/dp/B00J9QVVG8?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></li>
+</ul></div>
+<p class="fineprint">These are fit-for-purpose picks, not a hands-on test. We have not cooked on a new pan with every one of these. Prices move — check the current price before you buy.</p>
 <figure class="guide-hero"><picture>
 <source srcset="images/cast-iron-gifts.webp" type="image/webp">
 <img src="images/cast-iron-gifts.jpg" width="864" height="702" alt="A black cast iron skillet with a red scraper, a small oil bottle, a chainmail scrubber, and a pine sprig tied with red ribbon on a dark wood table." loading="eager">
 </picture></figure>
-<p class="byline">By the Counter &amp; Cupboard kitchen &middot; November 2026</p>
-<p class="disclosure-note">This guide contains affiliate links. If you buy something through one of them, we may earn a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. <a href="disclosure.html">Full disclosure here.</a></p>
-<p class="fineprint">These are fit-for-purpose picks, not a hands-on test. We have not cooked on a new pan with every one of these. Prices move — check the current price before you buy.</p>
-<div class="quick-picks"><span class="eyebrow">Quick picks</span>
-<ul>
-<li><strong>Lodge pan scrapers, two-pack</strong><span>The first tool for stuck food, after the pan has cooled. Plastic, so keep it off a hot skillet.</span><a class="cta" href="https://www.amazon.com/dp/B0039UU9UO?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></li>
-<li><strong>Lodge chainmail scrubbing pad</strong><span>For the bit the scraper misses. Still dry the pan afterward.</span><a class="cta" href="https://www.amazon.com/dp/B07FRVWBYT?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></li>
-<li><strong>Lodge silicone hot handle holder</strong><span>A sleeve for a handle that is hotter than it looks. Listed for skillets 9 inches and up.</span><a class="cta" href="https://www.amazon.com/dp/B004QM8W0I?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></li>
-</ul></div>
 
 <div class="body">
 <p>A new cast iron skillet does not need a second skillet. It needs the small things that keep the first one in use: something to scrape with, something to grip, a wipe of oil, and a place to set it down that is not the bare table. The reasoning behind the pan itself is in the <a href="cast-iron-vs-nonstick.html">cast iron versus nonstick guide</a>. Smaller kitchen gifts are on the <a href="kitchen-stocking-stuffers-under-25.html">stocking-stuffers page</a>.</p>
 
 <h2>Cleaning it</h2>
-<h3>Lodge pan scrapers, two-pack</h3>
+<h3><a href="https://www.amazon.com/dp/B0039UU9UO?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Lodge pan scrapers, two-pack</a></h3>
 <p>For the first month, when eggs stick and a sponge feels like the wrong idea. These are two small polycarbonate scrapers, red and black, with different edges for corners. The honest caveat: they are plastic. Let the pan cool before you scrape. A hot skillet will win that argument.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B0039UU9UO?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B0039UU9UO?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
-<h3>Lodge chainmail scrubbing pad</h3>
-<p>For the crust the plastic scraper will not lift. It is stainless chainmail around a silicone grip, made for seasoned iron. The honest caveat: it cleans. It does not dry the pan or oil it. Rinse, scrub, dry on the burner, then a thin wipe of fat. Skip the scrubber if the only problem is that nobody dries the skillet.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B07FRVWBYT?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<h3><a href="https://www.amazon.com/dp/B07FRVWBYT?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Lodge chainmail scrubbing pad</a></h3>
+<p>For the crust the plastic scraper will not lift. It is stainless chainmail around a silicone grip, made for seasoned iron. The honest caveat: it cleans. It does not dry the pan or oil it. Rinse, scrub, dry on the burner, then a thin wipe of fat. Skip the scrubber if the only problem is that nobody dries the skillet. Checked December 12, 2026: Amazon has no featured offer. It is only sold by third-party sellers, and the price starts higher, around $30.</p>
+<p><a class="cta" href="https://www.amazon.com/dp/B07FRVWBYT?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
 <h2>Holding it, and oiling it</h2>
-<h3>Lodge silicone hot handle holder</h3>
+<h3><a href="https://www.amazon.com/dp/B004QM8W0I?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Lodge silicone hot handle holder</a></h3>
 <p>For the person who has already grabbed a cast iron handle straight off the stove. Lodge lists this silicone sleeve for skillets 9 inches and larger, and it is dishwasher safe. The honest caveat: a loose sleeve is a bad way to lift a pan of hot oil. Use it as a grip, and if it slops around on a smaller handle, use a dry towel instead. The listing is for 9-inch and larger skillets, not every little pan in the drawer.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B004QM8W0I?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B004QM8W0I?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
-<h3>Lodge seasoning spray, 8 ounces</h3>
+<h3><a href="https://www.amazon.com/dp/B00J9QVVG8?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Lodge seasoning spray, 8 ounces</a></h3>
 <p>For the wipe of oil after washing. The bottle is 100 percent canola oil, with no propellants, in a spray. The honest caveat: it is canola oil in a convenient bottle, not a coating that makes the pan nonstick by itself. Spray, then wipe until the surface looks dry, not sticky. Cooking with a little fat still does the real work. The listing also notes it is non-returnable under hazardous-materials rules, so do not buy it on a whim you cannot send back.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B00J9QVVG8?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B00J9QVVG8?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
 <h2>Covering it, and setting it down</h2>
-<h3>Lodge pre-seasoned cast iron lid, 10.25 inches</h3>
+<h3><a href="https://www.amazon.com/dp/B00008GKDH?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Lodge pre-seasoned cast iron lid, 10.25 inches</a></h3>
 <p>For someone whose pan is the 10.25-inch Lodge, model L8SK3, and who wants to braise or keep moisture in. Lodge's page says this lid fits that skillet, along with a few sibling pans, and that it is about 10 1/4 inches across. The honest caveat: Lodge's size names confuse people. Match the number stamped on the bottom of the pan before you buy. A lid for the wrong diameter is a heavy doorstop, and this one is cast iron, so it weighs like a lid should.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B00008GKDH?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B00008GKDH?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
-<h3>Lodge 7-inch silicone skillet trivet</h3>
+<h3><a href="https://www.amazon.com/dp/B07DR1JPN3?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Lodge 7-inch silicone skillet trivet</a></h3>
 <p>For setting a hot pan on a table without scarring it. It is a square silicone trivet with a skillet pattern, and the listing says it can also double as a handle pad. The honest caveat: do not put it in the oven. And check the color before you wrap it. The page title says turquoise, the description says black, and the listing offers several colors. Confirm which one is in the cart.</p>
-<p><a class="cta" href="https://www.amazon.com/dp/B07DR1JPN3?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">See it on Amazon</a></p>
+<p><a class="cta" href="https://www.amazon.com/dp/B07DR1JPN3?tag=counterandcup-20" target="_blank" rel="nofollow sponsored noopener">Check price on Amazon</a></p>
 
 <h2>Bottom line</h2>
 <p>Scraper, scrubber, a sleeve for the handle, oil for the wipe-down, and only then a lid if you know the pan's size. Check the price, and the lid diameter, the morning you buy. If the person would rather have coffee gear, the <a href="gifts-for-coffee-lovers-under-50.html">coffee gift guide</a> is the other list.</p>
